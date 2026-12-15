@@ -1,0 +1,29 @@
+[
+  {
+    "id": "silver_v5_ewma",
+    "name": "指数加权收益修正",
+    "algorithm": "指数加权移动平均",
+    "version": "v1.0",
+    "commodity": "白银",
+    "commodityCode": "AG0",
+    "features": [
+      "close"
+    ],
+    "mae": 326.3,
+    "status": "已训练 · 研究版本",
+    "enabled": true,
+    "file": "白银 EWMA",
+    "trainingCutoff": "2026-12-08",
+    "artifact": {
+      "kind": "linear",
+      "features": [
+        "close"
+      ],
+      "intercept": 0,
+      "weights": [
+        0.9987965935618218
+      ],
+      "training_cutoff": "2026-12-08"
+    }
+  }
+]

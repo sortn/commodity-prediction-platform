@@ -1,0 +1,167 @@
+[
+  {
+    "id": "acid_v6_huber",
+    "name": "Huber回归 · 硫酸（98%）现货",
+    "algorithm": "Huber回归",
+    "commodity": "硫酸（98%）现货",
+    "commodityCode": "H2SO4_98",
+    "version": "v1.0",
+    "features": [
+      "close",
+      "price_change",
+      "price_change_pct"
+    ],
+    "mae": 45.64,
+    "status": "已训练 · 研究版本",
+    "enabled": true,
+    "file": "稳健价格修正",
+    "trainingCutoff": "2026-11-24",
+    "artifact": {
+      "kind": "linear",
+      "features": [
+        "close",
+        "price_change",
+        "price_change_pct"
+      ],
+      "weights": [
+        0.9894715716336241,
+        0.297849562758621,
+        2.0599626088159075
+      ],
+      "intercept": 7.688242110920307,
+      "training_cutoff": "2026-11-24"
+    }
+  },
+  {
+    "id": "acid_v6_median",
+    "name": "中位数回归 · 硫酸（98%）现货",
+    "algorithm": "中位数回归",
+    "commodity": "硫酸（98%）现货",
+    "commodityCode": "H2SO4_98",
+    "version": "v1.0",
+    "features": [
+      "close",
+      "price_change",
+      "price_change_pct"
+    ],
+    "mae": 52.45,
+    "status": "已训练 · 研究版本",
+    "enabled": true,
+    "file": "稳健价格修正",
+    "trainingCutoff": "2026-11-24",
+    "artifact": {
+      "kind": "linear",
+      "features": [
+        "close",
+        "price_change",
+        "price_change_pct"
+      ],
+      "weights": [
+        0.9918683464601722,
+        0.42842480898018176,
+        1.730467979031408
+      ],
+      "intercept": 6.699180701557868,
+      "training_cutoff": "2026-11-24"
+    }
+  },
+  {
+    "id": "acid_v6_delta_ridge",
+    "name": "价差岭回归 · 硫酸（98%）现货",
+    "algorithm": "价差岭回归",
+    "commodity": "硫酸（98%）现货",
+    "commodityCode": "H2SO4_98",
+    "version": "v1.0",
+    "features": [
+      "close",
+      "price_change",
+      "price_change_pct"
+    ],
+    "mae": 49.57,
+    "status": "已训练 · 研究版本",
+    "enabled": true,
+    "file": "稳健价格修正",
+    "trainingCutoff": "2026-11-24",
+    "artifact": {
+      "kind": "linear",
+      "features": [
+        "close",
+        "price_change",
+        "price_change_pct"
+      ],
+      "weights": [
+        0.994195900823189,
+        0.49688018319900246,
+        1.9644020754616152
+      ],
+      "intercept": 6.940322872215924,
+      "training_cutoff": "2026-11-24"
+    }
+  },
+  {
+    "id": "acid_v6_bayesian",
+    "name": "贝叶斯价差回归 · 硫酸（98%）现货",
+    "algorithm": "贝叶斯价差回归",
+    "commodity": "硫酸（98%）现货",
+    "commodityCode": "H2SO4_98",
+    "version": "v1.0",
+    "features": [
+      "close",
+      "price_change",
+      "price_change_pct"
+    ],
+    "mae": 49.16,
+    "status": "已训练 · 研究版本",
+    "enabled": true,
+    "file": "稳健价格修正",
+    "trainingCutoff": "2026-11-24",
+    "artifact": {
+      "kind": "linear",
+      "features": [
+        "close",
+        "price_change",
+        "price_change_pct"
+      ],
+      "weights": [
+        0.9935252108788746,
+        0.5508722218165726,
+        1.6611518068654363
+      ],
+      "intercept": 7.407875650231483,
+      "training_cutoff": "2026-11-24"
+    }
+  },
+  {
+    "id": "acid_v6_direction_logit",
+    "name": "方向逻辑回归 · 硫酸（98%）现货",
+    "algorithm": "方向逻辑回归",
+    "commodity": "硫酸（98%）现货",
+    "commodityCode": "H2SO4_98",
+    "version": "v1.0",
+    "features": [
+      "close",
+      "price_change",
+      "price_change_pct"
+    ],
+    "mae": 45.3,
+    "status": "已训练 · 研究版本",
+    "enabled": true,
+    "file": "稳健价格修正",
+    "trainingCutoff": "2026-11-24",
+    "artifact": {
+      "kind": "linear",
+      "features": [
+        "close",
+        "price_change",
+        "price_change_pct"
+      ],
+      "weights": [
+        0.9950558088491648,
+        0.21308554543812913,
+        3.0487015110136553
+      ],
+      "intercept": 5.886401204350075,
+      "training_cutoff": "2026-11-24"
+    }
+  }
+]

@@ -1,0 +1,221 @@
+[
+  {
+    "id": "sugar_v6_huber",
+    "name": "Huber回归 · 白砂糖",
+    "algorithm": "Huber回归",
+    "commodity": "白砂糖",
+    "commodityCode": "SR",
+    "version": "v1.0",
+    "features": [
+      "close",
+      "open",
+      "high",
+      "low",
+      "settlement",
+      "sr_ret1"
+    ],
+    "mae": 26.59,
+    "status": "已训练 · 研究版本",
+    "enabled": true,
+    "file": "稳健价格修正",
+    "trainingCutoff": "2026-12-08",
+    "artifact": {
+      "kind": "linear",
+      "features": [
+        "close",
+        "open",
+        "high",
+        "low",
+        "settlement",
+        "sr_ret1"
+      ],
+      "weights": [
+        0.999869168443361,
+        -0.00010409519554383346,
+        -0.00011968842291950333,
+        -0.0001346197142333485,
+        -0.00012059637494109696,
+        0.16106812057612976
+      ],
+      "intercept": 2.6127188220858533,
+      "training_cutoff": "2026-12-08"
+    }
+  },
+  {
+    "id": "sugar_v6_median",
+    "name": "中位数回归 · 白砂糖",
+    "algorithm": "中位数回归",
+    "commodity": "白砂糖",
+    "commodityCode": "SR",
+    "version": "v1.0",
+    "features": [
+      "close",
+      "open",
+      "high",
+      "low",
+      "settlement",
+      "sr_ret1"
+    ],
+    "mae": 26.59,
+    "status": "已训练 · 研究版本",
+    "enabled": true,
+    "file": "稳健价格修正",
+    "trainingCutoff": "2026-12-08",
+    "artifact": {
+      "kind": "linear",
+      "features": [
+        "close",
+        "open",
+        "high",
+        "low",
+        "settlement",
+        "sr_ret1"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "intercept": -1.0,
+      "training_cutoff": "2026-12-08"
+    }
+  },
+  {
+    "id": "sugar_v6_delta_ridge",
+    "name": "价差岭回归 · 白砂糖",
+    "algorithm": "价差岭回归",
+    "commodity": "白砂糖",
+    "commodityCode": "SR",
+    "version": "v1.0",
+    "features": [
+      "close",
+      "open",
+      "high",
+      "low",
+      "settlement",
+      "sr_ret1"
+    ],
+    "mae": 26.57,
+    "status": "已训练 · 研究版本",
+    "enabled": true,
+    "file": "稳健价格修正",
+    "trainingCutoff": "2026-12-08",
+    "artifact": {
+      "kind": "linear",
+      "features": [
+        "close",
+        "open",
+        "high",
+        "low",
+        "settlement",
+        "sr_ret1"
+      ],
+      "weights": [
+        0.9988372269493828,
+        -0.0010443927697112588,
+        -0.0010589791782849363,
+        -0.0011936378538211472,
+        -0.0011059197841191194,
+        0.6071919641949418
+      ],
+      "intercept": 29.90209968095639,
+      "training_cutoff": "2026-12-08"
+    }
+  },
+  {
+    "id": "sugar_v6_bayesian",
+    "name": "贝叶斯价差回归 · 白砂糖",
+    "algorithm": "贝叶斯价差回归",
+    "commodity": "白砂糖",
+    "commodityCode": "SR",
+    "version": "v1.0",
+    "features": [
+      "close",
+      "open",
+      "high",
+      "low",
+      "settlement",
+      "sr_ret1",
+      "sr_receipts",
+      "sr_receipts_change",
+      "sr_receipts_forecast"
+    ],
+    "mae": 26.58,
+    "status": "已训练 · 研究版本",
+    "enabled": true,
+    "file": "稳健价格修正",
+    "trainingCutoff": "2026-12-08",
+    "artifact": {
+      "kind": "linear",
+      "features": [
+        "close",
+        "open",
+        "high",
+        "low",
+        "settlement",
+        "sr_ret1",
+        "sr_receipts",
+        "sr_receipts_change",
+        "sr_receipts_forecast"
+      ],
+      "weights": [
+        0.9993178807783061,
+        -0.0006628206028225109,
+        -0.0006568378538045191,
+        -0.0007001567026655593,
+        -0.0006733069643418576,
+        0.22000295040602175,
+        2.283894317667919e-05,
+        1.4203335613521511e-05,
+        -0.00011236316845391748
+      ],
+      "intercept": 17.052866572990578,
+      "training_cutoff": "2026-12-08"
+    }
+  },
+  {
+    "id": "sugar_v6_direction_logit",
+    "name": "方向逻辑回归 · 白砂糖",
+    "algorithm": "方向逻辑回归",
+    "commodity": "白砂糖",
+    "commodityCode": "SR",
+    "version": "v1.0",
+    "features": [
+      "close",
+      "open",
+      "high",
+      "low",
+      "settlement",
+      "sr_ret1"
+    ],
+    "mae": 26.59,
+    "status": "已训练 · 研究版本",
+    "enabled": true,
+    "file": "稳健价格修正",
+    "trainingCutoff": "2026-12-08",
+    "artifact": {
+      "kind": "linear",
+      "features": [
+        "close",
+        "open",
+        "high",
+        "low",
+        "settlement",
+        "sr_ret1"
+      ],
+      "weights": [
+        0.9993422185592855,
+        -0.0005019099674459284,
+        -0.0008079783251857057,
+        -0.0006086904095392483,
+        -0.0006499143405626757,
+        0.7495966667100931
+      ],
+      "intercept": 17.386618585464124,
+      "training_cutoff": "2026-12-08"
+    }
+  }
+]
